@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-20-opening-flash-1",
+  "version": "2026-11-28-photo-send-1",
   "groups": {
     "shell": {
       "files": [
@@ -132,8 +132,8 @@
     ]
   },
   "bytes": {
-    "shell": 817640,
-    "services": 2672590,
+    "shell": 818203,
+    "services": 2675463,
     "calendar": 25095,
     "archives": 99389,
     "drift": 21226,
