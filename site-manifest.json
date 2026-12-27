@@ -1,9 +1,9 @@
 {
-  "version": "2026-11-28-photo-send-1",
+  "version": "2026-12-28-library-1",
   "groups": {
     "shell": {
       "files": [
-        "js/device.js",
+        "js/device.js", "js/snow-library.js",
         "js/idb.js",
         "js/contacts.js",
         "js/applock.js",
@@ -125,7 +125,7 @@
   },
   "coverage": {
     "nativeScripts": 65,
-    "managedFiles": 67,
+    "managedFiles": 68,
     "initialScript": "js/appearance-boot.js",
     "replacedScripts": [
       "js/private-design.js"
