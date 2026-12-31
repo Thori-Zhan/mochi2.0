@@ -12995,7 +12995,6 @@ html[data-private-home-ready] #page-phone .app-grid>.app:not(.confirm-all):not([
       </div>
       <div class="fav-tabs">
         <button class="fav-tab sel" data-rp="chat">聊天</button>
-        <button class="fav-tab" data-rp="group">群聊</button>
         <button class="fav-tab" data-rp="mail">信箱</button>
         <button class="fav-tab" data-rp="feed">朋友圈</button>
         <button class="fav-tab" data-rp="ck">查岗</button>
@@ -13198,39 +13197,6 @@ html[data-private-home-ready] #page-phone .app-grid>.app:not(.confirm-all):not([
           </div>
           </div>
           </div>
-        <div class="gs-panel" data-rpanel="group" hidden="">
-          <div class="gs-title">被动回复（群聊里每个联系人回你）</div>
-          <div class="gs-sub">发送消息后每个联系人按概率回你；也可在群聊里 @ 指定成员（@ 的成员必定回复）</div>
-            <div class="gs-row"><span>连发的算一轮（群聊）</span><label class="toggle"><span class="tk"></span></label></div>
-            <div class="gs-sub"><b>默认关闭＝一切照旧</b>（你在群里每发一条，成员各排一批）。打开后：你连着发的那几条并成<b>一轮</b>，一轮只让成员们接一次话；每多补一句把这轮收口往后推 1.5 秒、最多 8 秒；@ 谁、引用什么都以这一轮最后那句为准。<b>每个群各排各的轮</b>，切到别的群不影响这个群排着的轮；成员各自多久回仍按上面「回复速度」抽，不额外加等待。<b>这一枚是全局的</b>（对所有群聊生效，不跟随单个联系人的「连发的算一轮」档位）。改动即时保存。</div>
-          <div class="set-group glass">
-            <div class="gs-row"><span>每个联系人回复概率</span><div class="stepper" data-k="gc-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>回复速度最短（秒）</span><div class="stepper" data-k="gc-rs-min" data-min="1" data-max="60" data-step="1"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>回复速度最长（秒）</span><div class="stepper" data-k="gc-rs-max" data-min="2" data-step="1"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>回复条数最少</span><div class="stepper" data-k="gc-reply-min" data-min="1" data-max="10" data-step="1"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>回复条数最多</span><div class="stepper" data-k="gc-reply-max" data-min="1" data-max="20" data-step="1"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-sub"><b>这两项＝你每发 1 条消息，群里每个回你的成员就各回你几条（在最少~最多之间随机）。</b>默认 1~2 条。<b>注意：这是「每条消息、每个成员」的条数，不是 TA 一天最多发几条，不建议调大</b>——成员是各算各的（调到 5、3 个人同时回你 ＝ 一屏 15 条），你连着发的每句话还各触发一批。嫌刷屏就把这两项都调成 1；关掉下面的「多字卡回复」总开关也能锁死一条（关闭后这里设几条都只回 1 条）。</div>
-            <div class="gs-sub">本上限只管「每发一条消息触发的这批基础回复」，撤回后的补发不占名额、会额外多发，所以实际收到的可能比这里设的条数多。</div>
-            <div class="gs-row"><span>拍一拍概率</span><div class="stepper" data-k="gc-touch-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>表情包概率</span><div class="stepper" data-k="gc-sticker-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>emoji 概率</span><div class="stepper" data-k="gc-emoji-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>图片概率</span><div class="stepper" data-k="gc-image-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>语音概率</span><div class="stepper" data-k="gc-voice-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>颜文字附加概率</span><div class="stepper" data-k="gc-kaomoji-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>引用概率</span><div class="stepper" data-k="gc-quote-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>撤回概率</span><div class="stepper" data-k="gc-rc-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>撤回补发概率</span><div class="stepper" data-k="gc-rc-refix" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-          </div>
-          <div class="gs-title">每条消息使用多字卡回复</div>
-          <div class="set-group glass">
-            <div class="gs-row"><span>多字卡回复</span><label class="toggle"><span class="tk"></span></label></div>
-            <div class="gs-sub">总开关：关闭后每个成员每条消息只回一条、只用一张字卡（「颜文字附加概率」也不再往同一条气泡里拼第二张字卡）；开启后条数由上方「回复条数」与下方「最少/最多条数」控制</div>
-            <div class="gs-row"><span>触发概率</span><div class="stepper" data-k="gc-py-prob" data-min="0" data-max="100" data-step="5"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>最少条数</span><div class="stepper" data-k="gc-py-min" data-min="1" data-max="10" data-step="1"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-            <div class="gs-row"><span>最多条数</span><div class="stepper" data-k="gc-py-max" data-min="2" data-max="10" data-step="1"><button class="stp-min">−</button><button class="stp-max">+</button></div></div>
-          </div>
-          <div class="gs-sub" style="padding:0 14px 14px">群聊设置全局生效（所有桌面/联系人共用），修改后直接生效</div>
-        </div>
         <div class="gs-panel" data-rpanel="mail" hidden="">
           <div class="gs-title">信件内容</div>
           <div class="set-group glass">
