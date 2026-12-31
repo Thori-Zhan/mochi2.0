@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-30-d1",
+  "version": "2027-01-01-restore-snow1215",
   "groups": {
     "shell": {
       "files": [
-        "js/device.js", "js/snow-library.js",
+        "js/device.js",
         "js/idb.js",
         "js/contacts.js",
         "js/applock.js",
@@ -125,7 +125,7 @@
   },
   "coverage": {
     "nativeScripts": 65,
-    "managedFiles": 68,
+    "managedFiles": 67,
     "initialScript": "js/appearance-boot.js",
     "replacedScripts": [
       "js/private-design.js"
